@@ -1,0 +1,28 @@
+{
+  "definitions": [
+    {
+      "title": "Page Hero Banner",
+      "id": "page-hero-banner",
+      "plugins": {
+        "xwalk": {
+          "page": {
+            "resourceType": "edc/components/content/pageherobanner"
+          }
+        }
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": "page-hero-banner",
+      "fields": [
+        {
+          "component": "text",
+          "name": "tagline",
+          "label": "Tagline"
+        }
+      ]
+    }
+  ],
+  "filters": []
+}
